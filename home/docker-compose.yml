@@ -171,3 +171,4 @@ include:
     - ./bookorbit/compose.yml
     - ./audiobookshelf/compose.yml
     - ./readeck/compose.yml
+    # - ./bookmark-enricher/compose.yml
