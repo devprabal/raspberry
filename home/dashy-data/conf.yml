@@ -71,6 +71,11 @@ sections:
         icon: sh-readeck
         url: http://10.212.244.230:8217/
         target: newtab
+      - title: Markdown-Viewer
+        description: feature-rich md editor
+        icon: si-markdown
+        url: http://10.212.244.230:8719/
+        target: newtab
   - name: Monitoring
     icon: mdi-check-all
     items:
@@ -103,12 +108,12 @@ sections:
       - title: Run llama.cpp
         description: how to start?
         icon: mdi-note
-        url: http://10.212.244.230:8100/note/run%20llama%20cpp%20server%20on%20rpi
+        url: http://10.212.244.230:8713/notes/run%20llama%20cpp%20server%20on%20rpi.md
         target: newtab
       - title: Run glances
         description: how to start?
         icon: mdi-note
-        url: http://10.212.244.230:8100/note/Run%20glances
+        url: http://10.212.244.230:8713/notes/Run%20glances.md
         target: newtab
       - title: Enable not running services
         description: Manually from docker-compose.yml

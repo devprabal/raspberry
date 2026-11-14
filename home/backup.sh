@@ -68,6 +68,10 @@ mkdir -p linkding-db
 cp ~/linkding-db/db.sqlite3 ./linkding-db/db.sqlite3
 cp ~/linkding-db/tasks.sqlite3 ./linkding-db/tasks.sqlite3
 
+## Markdown-Viewer
+mkdir -p Markdown-Viewer
+cp ~/Markdown-Viewer/compose.yml ./Markdown-Viewer/compose.yml
+
 ## pi-hole
 mkdir -p pi-hole-data
 ## claude says not to publicly backup the toml config file for pihole
