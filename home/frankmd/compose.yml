@@ -1,6 +1,7 @@
 services:
   frankmd:
-    image: akitaonrails/frankmd:latest
+    image: akitaonrails/frankmd:1.16.2
+    platform: linux/arm64
     container_name: frankmd
     restart: unless-stopped
     ports:

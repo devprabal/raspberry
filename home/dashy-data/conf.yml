@@ -4,6 +4,11 @@ appConfig:
   language: en-GB
   layout: horizontal
   iconSize: large
+  # Let the llama.cpp launch note wrap beyond Dashy's two-line limit.
+  customCss: |-
+    .item.size-large[href="http://10.212.244.230:8500/"] { max-height: none; }
+    .item.size-large[href="http://10.212.244.230:8500/"] .tile-title { display: block; }
+    .item.size-large[href="http://10.212.244.230:8500/"] .tile-title p.description { height: auto; white-space: pre-line; }
   statusCheckInterval: 10
   showSplashScreen: true
 pageInfo:
@@ -21,10 +26,11 @@ sections:
         icon: sh-linkding
         url: http://10.212.244.230:9090/bookmarks
       - title: llama.cpp
-        description: LLM inference
+        description: |-
+          LLM inference
+          launch manually, see flatnotes
         icon: sh-llama-cpp-light
         url: http://10.212.244.230:8500/
-        displayData: launch manually, see flatnotes
         target: newtab
       - title: Home Assistant
         description: Smart Home IoT
